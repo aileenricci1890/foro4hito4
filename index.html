@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SweetLand</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <h1 class="header__logo">🍓 SweetLand 🍰</h1>
+    <nav class="header__nav">
+      <button class="menu-btn">☁️ Menú</button>
+      <ul class="nav__list">
+        <li><a href="#">Inicio</a></li>
+        <li class="dropdown">
+          <a href="#" class="dropdown__link">Productos ⬇️</a>
+          <ul class="dropdown__menu">
+            <li><a href="#">Cupcakes</a></li>
+            <li><a href="#">Galletitas</a></li>
+            <li><a href="#">Gelatinas</a></li>
+          </ul>
+        </li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section class="intro">
+      <h2>Bienvenido a SweetLand</h2>
+      <p>El rincón más dulce de internet 🌸💫</p>
+      <button id="verMasBtn">Ver más</button>
+    </section>
+
+    <section class="extra" id="extra">
+      <p>¡Disfruta de nuestras delicias pastel y alegra tu día! 🌈🍬</p>
+    </section>
+
+    <section class="form-section">
+      <h3>Contáctanos 🦋</h3>
+      <form id="contactForm">
+        <label for="name">Nombre:</label>
+        <input type="text" id="name" name="name" placeholder="Tu nombre...">
+
+        <label for="email">Correo:</label>
+        <input type="email" id="email" name="email" placeholder="ejemplo@mail.com">
+
+        <label for="message">Mensaje:</label>
+        <textarea id="message" name="message" placeholder="Escribe tu mensaje..."></textarea>
+
+        <button type="submit">Enviar 💌</button>
+      </form>
+      <p id="formMessage"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>🌷 SweetLand © 2025 - Hecho con amor y jQuery 💕</p>
+  </footer>
+</body>
+</html>
